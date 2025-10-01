@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Repo Keyword Opener",
+  "version": "1.0",
+  "description": "Open repositories on GitHub matching keywords in new tabs.",
+  "permissions": ["tabs", "scripting", "activeTab"],
+  "action": {
+    "default_title": "Open matching GitHub repos"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://github.com/*"
+  ]
+}
